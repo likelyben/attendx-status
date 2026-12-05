@@ -3,15 +3,15 @@
   "min_version_code": 2,
   "message": "",
   "blocklist": [],
-  "updated_at": "2026-10-08T00:00:00Z",
+  "updated_at": "2026-12-05T15:00:00Z",
   "latest_version_code": 2,
   "update_url": "https://your-link",
-   "notice": {
-    "id": "n-2026-11-19-1",
-    "published_at": "2026-11-19T12:00:00Z",
-    "title": "Everyone!",
-    "body": "No More Stressing Over Attendance, All The Best For Exams! .",
+  "notice": {
+    "id": "n-2026-12-05-beta-close",
+    "published_at": "2026-12-05T15:00:00Z",
+    "title": "Thank You for Using AttendX Beta!",
+    "body": "A huge thank you for testing AttendX Beta and sharing your feedback—it truly means a lot! AttendX Beta will be shutting down in a few days. Thank you for being part of the journey!",
     "audience": "all",
-    "style": "info"
+    "style": "warn"
   }
-  }
+}
