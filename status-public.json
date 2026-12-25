@@ -1,11 +1,11 @@
 {
-  "enabled": true,
+  "enabled": false,
   "min_version_code": 1,
   "latest_version_code": 1,
   "update_url": "https://github.com/likelyben/attendx-status/releases/download/v1.0/AttendX-v1.0.apk",
   "message": "",
   "blocklist": [],
-  "updated_at": "2026-12-25T15:52:49Z",
+  "updated_at": "2026-12-25T16:02:20Z",
   "notice": {
     "id": "welcome-v1.0",
     "published_at": "2026-11-19T13:00:00Z",
